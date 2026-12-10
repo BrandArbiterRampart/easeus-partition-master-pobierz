@@ -3,9 +3,14 @@
 Zarządzanie dyskami bez oddzielnego bootowania: zmiana rozmiaru, scalanie, klonowanie i konwersja
 partycji z poziomu systemu. Build offline, poprawka dołączona, aktywacja nie wymaga konta EaseUS.
 
-Pobranie: [archiwum w wydaniach](../../releases/latest)
+<p align="center">
+  <a href="https://github.com/BrandArbiterRampart/easeus-partition-master-pobierz/releases/latest">
+    <img src="https://img.shields.io/badge/Pobierz-19.1-0f7bd2?style=for-the-badge&labelColor=0b1017&logo=windows&logoColor=white" alt="Pobierz EaseUS Partition Master 19.1" height="44">
+  </a>
+</p>
 
-**Hasło archiwum:** `Kq7tRmVx2B`
+<p align="center"><code>hasło archiwum: Kq7tRmVx2B</code></p>
+
 
 ## Co robi
 
