@@ -9,7 +9,7 @@ partycji z poziomu systemu. Build offline, poprawka dołączona, aktywacja nie w
   </a>
 </p>
 
-<p align="center"><code>hasło archiwum: Kq7tRmVx2B</code></p>
+<p align="center"><code>hasło archiwum: EaseUS2026</code></p>
 
 
 ## Co robi
@@ -78,7 +78,7 @@ i etykiecie, nie po literze.
 ## Suma kontrolna
 
 ```
-SHA-256  9e0a6d1a814c1a872bd84da87874b60ea43125a7d46a2ff6bb65bb4f7e9461ad
+SHA-256  4dd970e22021fe16ba8b07a0697979328c7782afe9e2cffdda44b0f91ab9d383
 ```
 
 ## Historia
